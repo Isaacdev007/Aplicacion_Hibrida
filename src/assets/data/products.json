@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Procesador AMD Ryzen 5 5600X",
+    "category": "Procesadores",
+    "brand": "AMD",
+    "price": 189.99,
+    "stock": 12,
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80",
+    "description": "CPU de 6 nucleos y 12 hilos, ideal para gaming y productividad intermedia."
+  },
+  {
+    "id": 2,
+    "name": "Tarjeta Grafica NVIDIA RTX 4060",
+    "category": "Tarjetas Graficas",
+    "brand": "NVIDIA",
+    "price": 329.99,
+    "stock": 8,
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=800&q=80",
+    "description": "GPU de nueva generacion para jugar en 1080p/1440p con buen rendimiento."
+  },
+  {
+    "id": 3,
+    "name": "Memoria RAM Corsair 16GB DDR4",
+    "category": "Memorias RAM",
+    "brand": "Corsair",
+    "price": 64.99,
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=800&q=80",
+    "description": "Kit de memoria RAM 2x8GB DDR4 a 3200MHz para equipos de escritorio."
+  },
+  {
+    "id": 4,
+    "name": "SSD Samsung 1TB NVMe",
+    "category": "Almacenamiento",
+    "brand": "Samsung",
+    "price": 99.99,
+    "stock": 15,
+    "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800&q=80",
+    "description": "Unidad de estado solido NVMe con alta velocidad de lectura y escritura."
+  },
+  {
+    "id": 5,
+    "name": "Placa Base ASUS B550",
+    "category": "Placas Base",
+    "brand": "ASUS",
+    "price": 139.99,
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=800&q=80",
+    "description": "Motherboard ATX compatible con Ryzen serie 3000/5000 y memoria DDR4."
+  },
+  {
+    "id": 6,
+    "name": "Fuente de Poder EVGA 650W 80+ Bronze",
+    "category": "Fuentes de Poder",
+    "brand": "EVGA",
+    "price": 74.99,
+    "stock": 18,
+    "image": "https://images.unsplash.com/photo-1593642634443-44adaa06623a?auto=format&fit=crop&w=800&q=80",
+    "description": "Fuente certificada 80+ Bronze, estable para configuraciones de gama media."
+  },
+  {
+    "id": 7,
+    "name": "Gabinete NZXT H510",
+    "category": "Gabinetes",
+    "brand": "NZXT",
+    "price": 89.99,
+    "stock": 9,
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=800&q=80",
+    "description": "Gabinete ATX elegante con buena gestion de cables y flujo de aire."
+  },
+  {
+    "id": 8,
+    "name": "Monitor LG 24 pulgadas 144Hz",
+    "category": "Monitores",
+    "brand": "LG",
+    "price": 179.99,
+    "stock": 7,
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80",
+    "description": "Monitor Full HD con tasa de refresco de 144Hz para gaming fluido."
+  }
+]

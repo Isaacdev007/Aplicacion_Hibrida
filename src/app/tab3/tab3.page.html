@@ -1,17 +1,24 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title>
-      Tab 3
-    </ion-title>
+    <ion-title>Perfil</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 3</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-card *ngIf="(session$ | async) as session; else noSession">
+    <ion-card-header>
+      <ion-card-title>{{ session.displayName }}</ion-card-title>
+      <ion-card-subtitle>{{ session.username }}</ion-card-subtitle>
+    </ion-card-header>
+    <ion-card-content>
+      <p>Sesion iniciada: {{ session.loggedAt | date:'medium' }}</p>
+      <ion-button expand="block" color="danger" (click)="logout()">Cerrar sesion</ion-button>
+    </ion-card-content>
+  </ion-card>
 
-  <app-explore-container name="Tab 3 page"></app-explore-container>
+  <ng-template #noSession>
+    <ion-text color="medium">
+      <p>No hay sesion activa.</p>
+    </ion-text>
+  </ng-template>
 </ion-content>

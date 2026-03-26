@@ -1,0 +1,35 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/tab1"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Detalle</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-card *ngIf="product; else noProduct">
+    <img [src]="product.image" [alt]="product.name" />
+
+    <ion-card-header>
+      <ion-card-title>{{ product.name }}</ion-card-title>
+      <ion-card-subtitle>{{ product.brand }} - {{ product.category }}</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p>{{ product.description }}</p>
+      <h2 class="price">{{ product.price | currency:'USD' }}</h2>
+      <p>Stock disponible: {{ product.stock }}</p>
+
+      <ion-button expand="block" (click)="addToCart()">
+        Agregar al carrito
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ng-template #noProduct>
+    <ion-text color="medium">
+      <p>No se encontro el producto solicitado.</p>
+    </ion-text>
+  </ng-template>
+</ion-content>
